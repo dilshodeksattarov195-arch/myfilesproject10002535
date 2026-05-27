@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "useruetch",
+        "uuid": 22006335,
+        "checksum": "3i9h6"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
